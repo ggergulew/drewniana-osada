@@ -1,0 +1,16 @@
+{
+  "name": "Wooden Settlement",
+  "short_name": "Settlement",
+  "description": "Build a living wooden world in your room: roads, workshops, ships and 22 peoples.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#8a5a34",
+  "theme_color": "#7a4c2a",
+  "icons": [
+    { "src": "icons/icon-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any" },
+    { "src": "icons/icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any" },
+    { "src": "icons/icon-512-maskable.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" }
+  ]
+}
